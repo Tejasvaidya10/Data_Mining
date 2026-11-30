@@ -1,0 +1,4 @@
+Cluster_ID,n,flyer_week,extended_hours,event_week,week_num,piedmont,evening_block,midterm_week,spring_break,snack_week,Baseline_Residual,visits,Y_hat
+0,360,0.3,0.2,0.0,6.8,0.0,0.5,0.1,0.1,0.2,0.0,11.475,11.475
+1,155,0.265,0.2,0.123,6.768,1.0,0.503,0.123,0.077,0.394,7.642,37.519,29.878
+2,205,0.327,0.2,0.083,6.824,1.0,0.498,0.083,0.117,0.054,-5.778,23.316,29.094
